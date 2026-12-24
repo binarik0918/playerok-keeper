@@ -1,0 +1,7 @@
+configs/*.cfg
+storage/
+logs/
+backups/
+plugins/*.py
+__pycache__/
+*.pyc
